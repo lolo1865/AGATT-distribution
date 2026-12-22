@@ -1,4 +1,9 @@
 {
-  "admins": ["2006"],
-  "allowedUsers": ["2006"]
+  "admins": [
+    "2006"
+  ],
+  "allowedUsers": [
+    "2006",
+    "10897"
+  ]
 }
