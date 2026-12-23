@@ -5,5 +5,9 @@
   "allowedUsers": [
     "2006",
     "10897"
-  ]
+  ],
+  "names": {
+    "2006": "MALAGANNE Laurent",
+    "10897": "LANAO Marc"
+  }
 }
